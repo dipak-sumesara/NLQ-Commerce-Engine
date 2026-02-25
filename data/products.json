@@ -1,0 +1,162 @@
+[
+  {
+    "id": "p-001",
+    "name": "Asus ROG Strix G16",
+    "category": "laptop",
+    "brand": "Asus",
+    "price": 48999,
+    "rating": 4.6,
+    "tags": ["gaming", "16gb ram", "rtx 4060", "high refresh"],
+    "stock": 12
+  },
+  {
+    "id": "p-002",
+    "name": "Asus TUF Gaming F15",
+    "category": "laptop",
+    "brand": "Asus",
+    "price": 45999,
+    "rating": 4.4,
+    "tags": ["gaming", "durable", "144hz", "intel i7"],
+    "stock": 9
+  },
+  {
+    "id": "p-003",
+    "name": "Lenovo Legion 5",
+    "category": "laptop",
+    "brand": "Lenovo",
+    "price": 52999,
+    "rating": 4.7,
+    "tags": ["gaming", "ryzen", "rtx 4060", "16 inch"],
+    "stock": 7
+  },
+  {
+    "id": "p-004",
+    "name": "HP Victus 15",
+    "category": "laptop",
+    "brand": "HP",
+    "price": 41999,
+    "rating": 4.2,
+    "tags": ["gaming", "budget", "144hz", "ssd"],
+    "stock": 14
+  },
+  {
+    "id": "p-005",
+    "name": "Dell G15 Gaming Laptop",
+    "category": "laptop",
+    "brand": "Dell",
+    "price": 47999,
+    "rating": 4.3,
+    "tags": ["gaming", "intel", "rtx 3050", "15 inch"],
+    "stock": 5
+  },
+  {
+    "id": "p-006",
+    "name": "Apple MacBook Air M3",
+    "category": "laptop",
+    "brand": "Apple",
+    "price": 89999,
+    "rating": 4.8,
+    "tags": ["ultrabook", "lightweight", "battery", "creator"],
+    "stock": 8
+  },
+  {
+    "id": "p-007",
+    "name": "Samsung Galaxy S24",
+    "category": "smartphone",
+    "brand": "Samsung",
+    "price": 69999,
+    "rating": 4.6,
+    "tags": ["android", "amoled", "5g", "camera"],
+    "stock": 20
+  },
+  {
+    "id": "p-008",
+    "name": "Google Pixel 9",
+    "category": "smartphone",
+    "brand": "Google",
+    "price": 64999,
+    "rating": 4.5,
+    "tags": ["android", "camera", "ai features", "clean os"],
+    "stock": 15
+  },
+  {
+    "id": "p-009",
+    "name": "OnePlus 12",
+    "category": "smartphone",
+    "brand": "OnePlus",
+    "price": 59999,
+    "rating": 4.4,
+    "tags": ["android", "gaming", "fast charging", "120hz"],
+    "stock": 11
+  },
+  {
+    "id": "p-010",
+    "name": "Sony WH-1000XM5",
+    "category": "headphones",
+    "brand": "Sony",
+    "price": 29999,
+    "rating": 4.8,
+    "tags": ["noise cancelling", "wireless", "premium", "travel"],
+    "stock": 18
+  },
+  {
+    "id": "p-011",
+    "name": "Bose QuietComfort Ultra",
+    "category": "headphones",
+    "brand": "Bose",
+    "price": 32999,
+    "rating": 4.7,
+    "tags": ["noise cancelling", "comfort", "wireless", "premium"],
+    "stock": 10
+  },
+  {
+    "id": "p-012",
+    "name": "Logitech G Pro X Superlight",
+    "category": "accessory",
+    "brand": "Logitech",
+    "price": 11999,
+    "rating": 4.7,
+    "tags": ["gaming", "mouse", "wireless", "esports"],
+    "stock": 26
+  },
+  {
+    "id": "p-013",
+    "name": "Razer BlackWidow V4",
+    "category": "accessory",
+    "brand": "Razer",
+    "price": 14999,
+    "rating": 4.5,
+    "tags": ["gaming", "keyboard", "mechanical", "rgb"],
+    "stock": 16
+  },
+  {
+    "id": "p-014",
+    "name": "LG UltraGear 27-inch",
+    "category": "monitor",
+    "brand": "LG",
+    "price": 27999,
+    "rating": 4.6,
+    "tags": ["gaming", "165hz", "qhd", "ips"],
+    "stock": 13
+  },
+  {
+    "id": "p-015",
+    "name": "Acer Nitro 5",
+    "category": "laptop",
+    "brand": "Acer",
+    "price": 43999,
+    "rating": 4.3,
+    "tags": ["gaming", "budget", "15 inch", "ssd"],
+    "stock": 0
+  },
+  {
+    "id": "p-016",
+    "name": "MSI Katana 15",
+    "category": "laptop",
+    "brand": "MSI",
+    "price": 49999,
+    "rating": 4.4,
+    "tags": ["gaming", "rtx 4050", "intel i7", "144hz"],
+    "stock": 6
+  }
+]
